@@ -209,4 +209,4 @@ Related architecture question: https://github.com/NousResearch/hermes-agent/issu
 
 ## License
 
-MIT. See `LICENSE`.
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE).

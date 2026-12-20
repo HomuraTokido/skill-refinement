@@ -142,4 +142,4 @@ Subagent 使用 skill 并追加 lesson candidate。它们不拥有 skill 的更�
 
 ## License
 
-MIT. 详见 `LICENSE`。
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)。
