@@ -1,5 +1,7 @@
 # skill-refinement（技能迭代）
 
+[English](./README.md) · **简体中文**
+
 Subagent 学到了你的系统会遗忘的东西。
 
 `skill-refinement` 是一套审核循环：把 subagent 的真实失败、反复成本和边界案例，转化为经过审核的、对可复用 skill 和 role brief 的改进。
@@ -38,6 +40,8 @@ Decision: 已提升到 migration skill 中
 ```
 
 只凭常识写出来的 skill 是浅的。从真实失败中长出来的 skill 不是。
+
+一位开发专家遇到的困难，后来是怎样传到另外 71 位专家手里的？[《从智能体到组织》](https://homura-tokido.com/from-agents-to-organizations.html) 记录了 [Specialist](https://github.com/HomuraTokido/specialist-subagents) 中一次指南修订的去向。这是一个实践案例。下面的步骤用普通文本就能完成。
 
 ## 适用任何 Agent
 

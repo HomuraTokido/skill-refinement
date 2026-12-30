@@ -1,5 +1,7 @@
 # skill-refinement
 
+**English** · [简体中文](./README_CN.md)
+
 Subagents learn things your system forgets.
 
 `skill-refinement` is a review loop for turning real subagent failures, repeated
@@ -47,6 +49,8 @@ Decision: promoted to migration skill
 
 Skills written only from common sense are shallow. Skills grown from real
 failures are not.
+
+How did one coding specialist’s difficulties reach 71 others? [From Agents to Organizations](https://homura-tokido.com/from-agents-to-organizations-en.html) follows a guide revision through [Specialist](https://github.com/HomuraTokido/specialist-subagents). You can try the review process below with plain text files.
 
 ## Use With Any Agent
 
